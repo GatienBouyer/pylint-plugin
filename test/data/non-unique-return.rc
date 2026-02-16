@@ -1,0 +1,4 @@
+[MAIN]
+load-plugins=my_plugin
+disable=all
+enable=unique-returns
